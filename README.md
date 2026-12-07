@@ -5,6 +5,8 @@
 **Date:** 2nd December 2026  
 
 > A Supervised Machine Learning + Streamlit application that predicts whether an enterprise server will fail within the next 7 days. Built and benchmarked locally on an 8GB RAM laptop.
+> Working link:https://sentinelgrid-aigit-lv5ojjfrdghc8cgbvji8fy.streamlit.app/
+
 
 ---
 
